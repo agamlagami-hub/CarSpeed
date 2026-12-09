@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CarSpeed")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ad871967320afb26934d3060636cc32cac2e1d0f")]
 [assembly: System.Reflection.AssemblyProductAttribute("CarSpeed")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CarSpeed")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

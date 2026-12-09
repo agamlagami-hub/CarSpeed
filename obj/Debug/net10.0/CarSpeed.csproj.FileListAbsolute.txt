@@ -1,0 +1,15 @@
+/home/agamlagami/Desktop/Programming/C#/CarSpeed/obj/Debug/net10.0/CarSpeed.GeneratedMSBuildEditorConfig.editorconfig
+/home/agamlagami/Desktop/Programming/C#/CarSpeed/obj/Debug/net10.0/CarSpeed.AssemblyInfoInputs.cache
+/home/agamlagami/Desktop/Programming/C#/CarSpeed/obj/Debug/net10.0/CarSpeed.AssemblyInfo.cs
+/home/agamlagami/Desktop/Programming/C#/CarSpeed/obj/Debug/net10.0/CarSpeed.csproj.CoreCompileInputs.cache
+/home/agamlagami/Desktop/Programming/C#/CarSpeed/obj/Debug/net10.0/CarSpeed.sourcelink.json
+/home/agamlagami/Desktop/Programming/C#/CarSpeed/bin/Debug/net10.0/CarSpeed
+/home/agamlagami/Desktop/Programming/C#/CarSpeed/bin/Debug/net10.0/CarSpeed.deps.json
+/home/agamlagami/Desktop/Programming/C#/CarSpeed/bin/Debug/net10.0/CarSpeed.runtimeconfig.json
+/home/agamlagami/Desktop/Programming/C#/CarSpeed/bin/Debug/net10.0/CarSpeed.dll
+/home/agamlagami/Desktop/Programming/C#/CarSpeed/bin/Debug/net10.0/CarSpeed.pdb
+/home/agamlagami/Desktop/Programming/C#/CarSpeed/obj/Debug/net10.0/CarSpeed.dll
+/home/agamlagami/Desktop/Programming/C#/CarSpeed/obj/Debug/net10.0/refint/CarSpeed.dll
+/home/agamlagami/Desktop/Programming/C#/CarSpeed/obj/Debug/net10.0/CarSpeed.pdb
+/home/agamlagami/Desktop/Programming/C#/CarSpeed/obj/Debug/net10.0/CarSpeed.genruntimeconfig.cache
+/home/agamlagami/Desktop/Programming/C#/CarSpeed/obj/Debug/net10.0/ref/CarSpeed.dll
